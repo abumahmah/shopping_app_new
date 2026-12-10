@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # My First Flutter Shopping App 👟
 
 Welcome to my very first Flutter project! I'm building this app to learn how to create cool mobile apps from scratch. 
@@ -33,3 +34,7 @@ If you want to try it out, you'll need [Flutter](https://flutter.dev/get-started
 ---
 
 *I'm still a beginner, but I'm excited to grow as a developer. Thanks for checking out my first steps!*
+=======
+# shopping_app_new
+A mobile app for browsing products and managing shopping carts. Still in progress.
+>>>>>>> 6f6f8fb171368ee7743bb4a74b1d1069ee1608fb
