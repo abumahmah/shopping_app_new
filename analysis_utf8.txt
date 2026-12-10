@@ -1,0 +1,5 @@
+﻿Analyzing shopping_app_new...                                   
+
+   info - Don't invoke 'print' in production code - lib\product_card.dart:36:19 - avoid_print
+   info - The variable name 'selected_size' isn't a lowerCamelCase identifier - lib\product_details_page.dart:18:7 - non_constant_identifier_names
+
